@@ -1,0 +1,18 @@
+L58 internal test, 2026-12-16. The separate Android arm64 PRoot executable
+(libproot.so) statically links Samba talloc 2.4.3. The unmodified source archives
+are included here. The PRoot program and loader source headers specify GPL-2.0
+or later, and talloc specifies LGPL-3.0 or later. See original notices in the
+archives, COPYING, GPL-3 and LGPL-3. Distribution review is pending.
+
+On Linux x86_64 extract this proot/ directory. With Python 3, make, tar, curl,
+unzip, coreutils, sed and the pinned NDK, run from the extracted directory:
+  NATIVE_ONLY=1 bash scripts/sources.sh
+  NATIVE_ONLY=1 bash scripts/native.sh
+The first command checks the archive SHA-256 and obtains NDK r27d if missing.
+The second adds string.h in ashmem_memfd.c for the C declarations, supplies
+the feature definitions in scripts/replace.h, generates the loader symbol
+offset, and builds the standalone loader and PRoot. To relink with changes to
+talloc, edit the extracted talloc-2.4.3 after sources.sh and rerun native.sh
+in a clean build tree. The two executable outputs under native/ map unchanged
+to lib/arm64-v8a/libloader.so and lib/arm64-v8a/libproot.so in a debug APK.
+Use your own debug signature. No application or production key is included.

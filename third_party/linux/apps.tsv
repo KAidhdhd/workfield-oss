@@ -1,0 +1,32 @@
+id	package	version	mode	source	source_version	snapshot	deb_sha256	main_license
+writer	libreoffice-writer	4:26.8.3.1-0+deb13u1	seed	libreoffice	4:26.8.3.1-0+deb13u1	https://snapshot.debian.org/package/libreoffice/4%3A26.8.3.1-0%2Bdeb13u1/	ef5da1c0e4923cf3c6427540284f428743aa2f5d89bdcfa01bd4bec7c5a5f886	MPL-2.0
+sheet	libreoffice-calc	4:26.8.3.1-0+deb13u1	seed	libreoffice	4:26.8.3.1-0+deb13u1	https://snapshot.debian.org/package/libreoffice/4%3A26.8.3.1-0%2Bdeb13u1/	d02b19006ce91e0cc648e84ecec92c88dd1377b99e1f105455c7ff9b377d5f47	MPL-2.0
+slides	libreoffice-impress	4:26.8.3.1-0+deb13u1	seed	libreoffice	4:26.8.3.1-0+deb13u1	https://snapshot.debian.org/package/libreoffice/4%3A26.8.3.1-0%2Bdeb13u1/	02f9ee2f510316aad439711b866849245c195d36173c3a40fe32da15f7ddd20c	MPL-2.0
+deb.abdd7c2d67726778dc8dd12a	l3afpad	0.8.18.1.11-4+b2	seed	l3afpad	0.8.18.1.11-4	https://snapshot.debian.org/package/l3afpad/0.8.18.1.11-4/	9744e255925b90eb87a353a244f453638edf42b9ac48fe555039982258c2ae9f	GPL-2+
+terminal	xterm	398-1	seed	xterm	398-1	https://snapshot.debian.org/package/xterm/398-1/	ea328eb319bda3e1be85042aba65c9be8fda1108400f13714794a280caef7802	MIT/X11 + notices
+image	gpicview	0.3.1-1	seed	gpicview	0.3.1-1	https://snapshot.debian.org/package/gpicview/0.3.1-1/	acb04fd2bf4fd680408c6e863ee082bf2e7e89980a1d43f6b7041163f27841f0	GPL-2
+deb.ed6f88657313f51725c14199	galculator	2.1.4-2	seed	galculator	2.1.4-2	https://snapshot.debian.org/package/galculator/2.1.4-2/	0a5ecb26fe229b05a7236f722ce4306a77330f966488723c8080924c9491f009	GPL-2+
+deb.6ba628b27baeb9b1cbbefa20	libreoffice-draw	4:26.8.3.1-0+deb13u1	seed	libreoffice	4:26.8.3.1-0+deb13u1	https://snapshot.debian.org/package/libreoffice/4%3A26.8.3.1-0%2Bdeb13u1/	8c0dce201c0b28de067473185f07e40da90196d8f655b44147d4356c2b5166b6	MPL-2.0
+code	geany	2.0-2	seed	geany	2.0-2	https://snapshot.debian.org/package/geany/2.0-2/	7ba36a226eea7ec60a156b60357146fcd90a5e8fb8db23dac5d3db46ffaaa8c1	GPL-2+
+deb.a8bb63113dd61aaf9518fe5b	gperiodic	3.0.3-2	local	gperiodic	3.0.3-2	https://snapshot.debian.org/package/gperiodic/3.0.3-2/	9cd758d2273419dfd3ddf7a9bf8ff1ff5905c048a5f16cdc9538434952d770ed	GPL-2.0+
+deb.432591c9e89c2c54302e6169	gucharmap	1:15.1.5-1+b1	local	gucharmap	1:15.1.5-1	https://snapshot.debian.org/package/gucharmap/1%3A15.1.5-1/	6c5c94a2c9b60896c8ef74f4e46081c1d1b25846f8cfcc455dd99916fcd8f119	GPL-3+
+deb.f5905355dc4361e290a84ed7	xarchiver	1:0.5.4.25-2	local	xarchiver	1:0.5.4.25-2	https://snapshot.debian.org/package/xarchiver/1%3A0.5.4.25-2/	4686d2e72462a9e69c330afbfd3ce10bccc02bab9386a8ec2dc2240dfbde9c59	GPL-2+
+deb.d9283c829ffc78ec6f1746af	gtkhash	1.5-3	local	gtkhash	1.5-3	https://snapshot.debian.org/package/gtkhash/1.5-3/	a137440ad85de67cb1f0eaa71029dbefe3fddeec8524cc220026d0d3d37e5c5a	GPL-2+
+deb.ba982bf927f9023770b534bb	baobab	48.0-2+b1	local	baobab	48.0-2	https://snapshot.debian.org/package/baobab/48.0-2/	e93d83a54df35e5d6a499272b44db2fcb523a5cba1dc86cebe31d5cc28e9c8c4	GPL-2+
+deb.d033ba7e431afb63c0e6eba5	ghex	46.2-2	local	ghex	46.2-2	https://snapshot.debian.org/package/ghex/46.2-2/	f577292350b43adb0bc551effadc0d2732648dd2fb9db6db3f5220d9daef4155	GPL-2+
+deb.7d6c1518d0635796d540a17a	scite	5.5.6-1	local	scite	5.5.6-1	https://snapshot.debian.org/package/scite/5.5.6-1/	77cf31b547192723eedfeb4253ca3b72101c179d893448f37c5fcca3922391c7	scintilla
+vim	vim	2:9.1.1230-2+deb13u2	local	vim	2:9.1.1230-2+deb13u2	https://snapshot.debian.org/package/vim/2%3A9.1.1230-2%2Bdeb13u2/	548ef412544bfd471ede29cdc109820bbf209e453eee363014b4fc6f86dbcc57	Vim
+deb.13072bc28546bf434b717590	featherpad	1.6.1-1	local	featherpad	1.6.1-1	https://snapshot.debian.org/package/featherpad/1.6.1-1/	9c907fd477f9bc55798e31d6131cdf2425c5a972e016f24172a2005145a3d70b	GPL-3.0+
+deb.32843cbaae6670550be120aa	ristretto	0.13.3-1	local	ristretto	0.13.3-1	https://snapshot.debian.org/package/ristretto/0.13.3-1/	8efbdab6268aae7631bb1058c8bd56967d4ade6e34ebd78eda75dd8d7700d685	GPL-2+
+deb.5edd1e5130613e446419750b	eog	47.0-1+deb13u1	local	eog	47.0-1+deb13u1	https://snapshot.debian.org/package/eog/47.0-1%2Bdeb13u1/	ff33aa7869de20ad74d2146c851a579879625fc4815f2a6645659e21028892d1	GPL-2+
+deb.96e3445f0d9dd3aaaf19d753	viewnior	1.8-5+b2	local	viewnior	1.8-5	https://snapshot.debian.org/package/viewnior/1.8-5/	26b805eef2cceb4b2403af538cf691c0881c0ac8189daeb8157e15208550dc97	GPL-3+
+deb.82e72b000478a6366f489374	gelemental	2.0.2-1.1+b2	local	gelemental	2.0.2-1.1	https://snapshot.debian.org/package/gelemental/2.0.2-1.1/	a1a4def20deebec7f7b8c1fc822d9cfbbe8ccc62b28ed9bb7f0166f028920204	GPL-3.0+
+deb.2020ab6193cd1f8d38329624	mtpaint	3.50.11-1	source	mtpaint	3.50.11-1	https://snapshot.debian.org/package/mtpaint/3.50.11-1/	b5d994dbdaac197fa004b4b094ef5658052f46d1abd746155bce5eb78b81e1c4	GPL-3+
+deb.c5cfe5280d49a6e772ef0578	file-roller	44.5-1	local	file-roller	44.5-1	https://snapshot.debian.org/package/file-roller/44.5-1/	e065c4cfec58516eaa03f9b7c928416cb93f19e8e4f07f7a7f1346ac30cdeb7d	GPL-2+
+deb.357f70cc6748dc6e76c21bc8	thunar	4.20.2-1+deb13u1	local	thunar	4.20.2-1+deb13u1	https://snapshot.debian.org/package/thunar/4.20.2-1%2Bdeb13u1/	f390240509b742d58c35a50bad12d31e9168e557ddb6dcf708e26724c4a33ea7	GPL + LGPL (thunarx/tdb)
+deb.08fc8869b32cfcf0d4ac6460	gedit	48.1-4	local	gedit	48.1-4	https://snapshot.debian.org/package/gedit/48.1-4/	6572ba8974abe229f1558566d758d59df6bc501bd64ad65f35786722bf7fe590	GPL-2 (Debian notice)
+deb.0642134a5fdaffa15e3616d1	gnome-text-editor	48.3-3	local	gnome-text-editor	48.3-3	https://snapshot.debian.org/package/gnome-text-editor/48.3-3/	90d68b8da31d0d61af9b2f528c5907baf71750168e55b9b7c186921ea255c452	GPL-3+
+pcmanfm	pcmanfm	1.4.0-1	local	pcmanfm	1.4.0-1	https://snapshot.debian.org/package/pcmanfm/1.4.0-1/	60602e04ffdd017822bbb3a468dc85060573b37520664453ed55921551f7bfae	GPL-2+
+xdisplay	x11-utils	7.7+7	local	x11-utils	7.7+7	https://snapshot.debian.org/package/x11-utils/7.7%2B7/	7a072cd6d1247c3c1f6d12bcc8816ea6e074dfda70a10fc1c9028fab60096fca	X11 / MIT
+tinyview	vim-tiny	2:9.1.1230-2+deb13u2	local	vim	2:9.1.1230-2+deb13u2	https://snapshot.debian.org/package/vim/2%3A9.1.1230-2%2Bdeb13u2/	3e3b2ff8462a24f2f14f4afb202ddafbf1358b12ba2f95f1e87edfed0bc33eae	Vim
+gwaterfall	gwaterfall	0.1-6	local	gwaterfall	0.1-6	https://snapshot.debian.org/package/gwaterfall/0.1-6/	8184011dd7bb4ec6296e28de2e010e2a2b5af65d990af0631743736617a51638	FSFULLRWD

@@ -1,0 +1,368 @@
+source	version	snapshot	binaries
+7zip	25.01+dfsg-1~deb13u2	https://snapshot.debian.org/package/7zip/25.01%2Bdfsg-1~deb13u2/	7zip
+abseil	20240722.0-4	https://snapshot.debian.org/package/abseil/20240722.0-4/	libabsl20240722
+acl	2.3.2-2	https://snapshot.debian.org/package/acl/2.3.2-2/	libacl1
+adduser	3.152	https://snapshot.debian.org/package/adduser/3.152/	adduser
+adwaita-icon-theme	48.1-1	https://snapshot.debian.org/package/adwaita-icon-theme/48.1-1/	adwaita-icon-theme
+alsa-lib	1.2.14-1+deb13u1	https://snapshot.debian.org/package/alsa-lib/1.2.14-1%2Bdeb13u1/	libasound2-data libasound2t64
+apparmor	4.1.0-1	https://snapshot.debian.org/package/apparmor/4.1.0-1/	libapparmor1
+appstream	1.0.5-1	https://snapshot.debian.org/package/appstream/1.0.5-1/	libappstream5
+apt	3.0.4	https://snapshot.debian.org/package/apt/3.0.4/	apt libapt-pkg7.0
+argon2	0~20190702+dfsg-4	https://snapshot.debian.org/package/argon2/0~20190702%2Bdfsg-4/	libargon2-1
+aspell	0.60.8.1-4	https://snapshot.debian.org/package/aspell/0.60.8.1-4/	libaspell15
+at-spi2-core	2.56.2-1+deb13u2	https://snapshot.debian.org/package/at-spi2-core/2.56.2-1%2Bdeb13u2/	at-spi2-common at-spi2-core gir1.2-atk-1.0 libatk-bridge2.0-0t64 libatk1.0-0t64 libatspi2.0-0t64
+atkmm1.6	2.28.4-1	https://snapshot.debian.org/package/atkmm1.6/2.28.4-1/	libatkmm-1.6-1v5
+attr	1:2.5.2-3	https://snapshot.debian.org/package/attr/1%3A2.5.2-3/	libattr1
+audit	1:4.0.2-2+deb13u1	https://snapshot.debian.org/package/audit/1%3A4.0.2-2%2Bdeb13u1/	libaudit-common libaudit1
+avahi	0.8-16	https://snapshot.debian.org/package/avahi/0.8-16/	libavahi-client3 libavahi-common-data libavahi-common3
+baobab	48.0-2	https://snapshot.debian.org/package/baobab/48.0-2/	baobab
+base-passwd	3.6.7	https://snapshot.debian.org/package/base-passwd/3.6.7/	base-passwd
+boost1.83	1.83.0-4.2	https://snapshot.debian.org/package/boost1.83/1.83.0-4.2/	libboost-iostreams1.83.0 libboost-locale1.83.0 libboost-thread1.83.0
+box2d	2.4.1-3	https://snapshot.debian.org/package/box2d/2.4.1-3/	libbox2d2
+brotli	1.1.0-2+deb13u1	https://snapshot.debian.org/package/brotli/1.1.0-2%2Bdeb13u1/	libbrotli1
+bubblewrap	0.12.0-1~deb13u1	https://snapshot.debian.org/package/bubblewrap/0.12.0-1~deb13u1/	bubblewrap
+bzip2	1.0.8-6	https://snapshot.debian.org/package/bzip2/1.0.8-6/	bzip2 libbz2-1.0
+cairo	1.18.4-1	https://snapshot.debian.org/package/cairo/1.18.4-1/	libcairo-gobject2 libcairo-script-interpreter2 libcairo2
+cairomm	1.14.5-2	https://snapshot.debian.org/package/cairomm/1.14.5-2/	libcairomm-1.0-1v5
+cdebconf	0.280	https://snapshot.debian.org/package/cdebconf/0.280/	libdebconfclient0
+clp	1.17.10+ds-1	https://snapshot.debian.org/package/clp/1.17.10%2Bds-1/	coinor-libclp1
+clucene-core	2.3.3.4+dfsg-1.2	https://snapshot.debian.org/package/clucene-core/2.3.3.4%2Bdfsg-1.2/	libclucene-contribs1t64 libclucene-core1t64
+coinmp	1.8.4+dfsg-2	https://snapshot.debian.org/package/coinmp/1.8.4%2Bdfsg-2/	coinor-libcoinmp0
+coinor-cbc	2.10.12+ds-1	https://snapshot.debian.org/package/coinor-cbc/2.10.12%2Bds-1/	coinor-libcbc3.1
+coinor-cgl	0.60.9+ds-1	https://snapshot.debian.org/package/coinor-cgl/0.60.9%2Bds-1/	coinor-libcgl1
+coinor-osi	0.108.10+ds-2	https://snapshot.debian.org/package/coinor-osi/0.108.10%2Bds-2/	coinor-libosi1v5
+coinutils	2.11.11+ds-5	https://snapshot.debian.org/package/coinutils/2.11.11%2Bds-5/	coinor-libcoinutils3v5
+colord	1.4.7-3	https://snapshot.debian.org/package/colord/1.4.7-3/	libcolord2
+coreutils	9.7-3	https://snapshot.debian.org/package/coreutils/9.7-3/	coreutils
+cups	2.4.10-3+deb13u2	https://snapshot.debian.org/package/cups/2.4.10-3%2Bdeb13u2/	libcups2t64
+curl	8.14.1-2+deb13u7	https://snapshot.debian.org/package/curl/8.14.1-2%2Bdeb13u7/	libcurl3t64-gnutls libcurl4t64
+cyrus-sasl2	2.1.28+dfsg1-9	https://snapshot.debian.org/package/cyrus-sasl2/2.1.28%2Bdfsg1-9/	libsasl2-2 libsasl2-modules-db
+dash	0.5.12-12	https://snapshot.debian.org/package/dash/0.5.12-12/	dash
+dav1d	1.5.1-1	https://snapshot.debian.org/package/dav1d/1.5.1-1/	libdav1d7
+db5.3	5.3.28+dfsg2-9	https://snapshot.debian.org/package/db5.3/5.3.28%2Bdfsg2-9/	libdb5.3t64
+dbus	1.16.2-2	https://snapshot.debian.org/package/dbus/1.16.2-2/	libdbus-1-3
+dbus	1.16.6-0+deb13u1	https://snapshot.debian.org/package/dbus/1.16.6-0%2Bdeb13u1/	dbus-bin dbus-daemon dbus-session-bus-common dbus-x11 libdbus-1-3
+dbus-glib	0.114-1	https://snapshot.debian.org/package/dbus-glib/0.114-1/	libdbus-glib-1-2
+dconf	0.40.0-5	https://snapshot.debian.org/package/dconf/0.40.0-5/	dconf-gsettings-backend dconf-service libdconf1
+debconf	1.5.91	https://snapshot.debian.org/package/debconf/1.5.91/	debconf
+debian-archive-keyring	2025.1	https://snapshot.debian.org/package/debian-archive-keyring/2025.1/	debian-archive-keyring
+debianutils	5.23.2	https://snapshot.debian.org/package/debianutils/5.23.2/	debianutils
+desktop-file-utils	0.28-1	https://snapshot.debian.org/package/desktop-file-utils/0.28-1/	desktop-file-utils
+dictionaries-common	1.30.10	https://snapshot.debian.org/package/dictionaries-common/1.30.10/	dictionaries-common
+diffutils	1:3.10-4	https://snapshot.debian.org/package/diffutils/1%3A3.10-4/	diffutils
+double-conversion	3.3.1-1	https://snapshot.debian.org/package/double-conversion/3.3.1-1/	libdouble-conversion3
+dpkg	1.22.22	https://snapshot.debian.org/package/dpkg/1.22.22/	dpkg
+duktape	2.7.0-2	https://snapshot.debian.org/package/duktape/2.7.0-2/	libduktape207
+e2fsprogs	1.47.2-3	https://snapshot.debian.org/package/e2fsprogs/1.47.2-3/	libcom-err2
+editorconfig-core	0.12.9+~0.17.1-1	https://snapshot.debian.org/package/editorconfig-core/0.12.9%2B~0.17.1-1/	libeditorconfig0
+elfutils	0.192-4	https://snapshot.debian.org/package/elfutils/0.192-4/	libelf1t64
+emacsen-common	3.0.8	https://snapshot.debian.org/package/emacsen-common/3.0.8/	emacsen-common
+enchant-2	2.8.2+dfsg1-3	https://snapshot.debian.org/package/enchant-2/2.8.2%2Bdfsg1-3/	libenchant-2-2
+eog	47.0-1+deb13u1	https://snapshot.debian.org/package/eog/47.0-1%2Bdeb13u1/	eog
+exempi	2.6.6-2	https://snapshot.debian.org/package/exempi/2.6.6-2/	libexempi8
+exiv2	0.28.5+dfsg-1	https://snapshot.debian.org/package/exiv2/0.28.5%2Bdfsg-1/	libexiv2-28 libexiv2-data
+exo	4.20.0-1	https://snapshot.debian.org/package/exo/4.20.0-1/	exo-utils libexo-2-0 libexo-common
+expat	2.9.0-1~deb13u1	https://snapshot.debian.org/package/expat/2.9.0-1~deb13u1/	libexpat1
+featherpad	1.6.1-1	https://snapshot.debian.org/package/featherpad/1.6.1-1/	featherpad
+file	1:5.46-5	https://snapshot.debian.org/package/file/1%3A5.46-5/	libmagic-mgc libmagic1t64
+file-roller	44.5-1	https://snapshot.debian.org/package/file-roller/44.5-1/	file-roller
+fontconfig	2.15.0-2.3	https://snapshot.debian.org/package/fontconfig/2.15.0-2.3/	fontconfig fontconfig-config libfontconfig1
+fonts-dejavu	2.37-8	https://snapshot.debian.org/package/fonts-dejavu/2.37-8/	fonts-dejavu-core fonts-dejavu-mono
+fonts-wqy-zenhei	0.9.45-8	https://snapshot.debian.org/package/fonts-wqy-zenhei/0.9.45-8/	fonts-wqy-zenhei
+freetype	2.13.3+dfsg-1+deb13u2	https://snapshot.debian.org/package/freetype/2.13.3%2Bdfsg-1%2Bdeb13u2/	libfreetype6
+fribidi	1.0.16-1	https://snapshot.debian.org/package/fribidi/1.0.16-1/	libfribidi0
+galculator	2.1.4-2	https://snapshot.debian.org/package/galculator/2.1.4-2/	galculator
+gcc-14	14.2.0-19	https://snapshot.debian.org/package/gcc-14/14.2.0-19/	gcc-14-base libatomic1 libgcc-s1 libgfortran5 libgomp1 libstdc++6
+gcr	3.41.2-3	https://snapshot.debian.org/package/gcr/3.41.2-3/	libgck-1-0 libgcr-base-3-1
+gdk-pixbuf	2.42.12+dfsg-4+deb13u1	https://snapshot.debian.org/package/gdk-pixbuf/2.42.12%2Bdfsg-4%2Bdeb13u1/	gir1.2-gdkpixbuf-2.0 libgdk-pixbuf-2.0-0 libgdk-pixbuf2.0-bin libgdk-pixbuf2.0-common
+geany	2.0-2	https://snapshot.debian.org/package/geany/2.0-2/	geany geany-common
+gedit	48.1-4	https://snapshot.debian.org/package/gedit/48.1-4/	gedit gedit-common
+gelemental	2.0.2-1.1	https://snapshot.debian.org/package/gelemental/2.0.2-1.1/	gelemental libelemental0t64
+ghex	46.2-2	https://snapshot.debian.org/package/ghex/46.2-2/	ghex libgtkhex-4-1
+glib-networking	2.80.1-1	https://snapshot.debian.org/package/glib-networking/2.80.1-1/	glib-networking glib-networking-common glib-networking-services
+glib2.0	2.84.4-3~deb13u5	https://snapshot.debian.org/package/glib2.0/2.84.4-3~deb13u5/	gir1.2-glib-2.0 libglib2.0-0t64 libglib2.0-bin libglib2.0-data
+glibc	2.41-12+deb13u5	https://snapshot.debian.org/package/glibc/2.41-12%2Bdeb13u5/	libc-bin libc6 libc6-dev
+glibc	2.41-12+deb13u6	https://snapshot.debian.org/package/glibc/2.41-12%2Bdeb13u6/	libc-bin libc-l10n libc6 locales
+glibmm2.4	2.66.8-1	https://snapshot.debian.org/package/glibmm2.4/2.66.8-1/	libglibmm-2.4-1t64
+gmp	2:6.3.0+dfsg-3	https://snapshot.debian.org/package/gmp/2%3A6.3.0%2Bdfsg-3/	libgmp10
+gnome-calculator	1:48.1-2	https://snapshot.debian.org/package/gnome-calculator/1%3A48.1-2/	gnome-calculator
+gnome-desktop	44.3-3	https://snapshot.debian.org/package/gnome-desktop/44.3-3/	gnome-desktop3-data libgnome-desktop-3-20t64
+gnome-keyring	48.0-1	https://snapshot.debian.org/package/gnome-keyring/48.0-1/	gnome-keyring
+gnome-text-editor	48.3-3	https://snapshot.debian.org/package/gnome-text-editor/48.3-3/	gnome-text-editor
+gnupg2	2.4.7-21+deb13u1	https://snapshot.debian.org/package/gnupg2/2.4.7-21%2Bdeb13u1/	dirmngr gnupg gnupg-l10n gpg gpg-agent gpgconf gpgsm gpgv
+gnutls28	3.8.9-3+deb13u4	https://snapshot.debian.org/package/gnutls28/3.8.9-3%2Bdeb13u4/	libgnutls30t64
+gobject-introspection	1.84.0-1	https://snapshot.debian.org/package/gobject-introspection/1.84.0-1/	gir1.2-freedesktop gir1.2-girepository-2.0 libgirepository-1.0-1
+gperiodic	3.0.3-2	https://snapshot.debian.org/package/gperiodic/3.0.3-2/	gperiodic
+gpgme1.0	1.24.2-3+deb13u1	https://snapshot.debian.org/package/gpgme1.0/1.24.2-3%2Bdeb13u1/	libgpgme11t64 libgpgmepp6t64
+gpicview	0.3.1-1	https://snapshot.debian.org/package/gpicview/0.3.1-1/	gpicview
+gpm	1.20.7-11	https://snapshot.debian.org/package/gpm/1.20.7-11/	libgpm2
+graphene	1.10.8-5	https://snapshot.debian.org/package/graphene/1.10.8-5/	libgraphene-1.0-0
+graphite2	1.3.14-2+deb13u1	https://snapshot.debian.org/package/graphite2/1.3.14-2%2Bdeb13u1/	libgraphite2-3
+grep	3.11-4	https://snapshot.debian.org/package/grep/3.11-4/	grep
+gsettings-desktop-schemas	48.0-1	https://snapshot.debian.org/package/gsettings-desktop-schemas/48.0-1/	gsettings-desktop-schemas
+gspell	1.14.0-2	https://snapshot.debian.org/package/gspell/1.14.0-2/	libgspell-1-3 libgspell-1-common
+gst-plugins-base1.0	1.26.2-1+deb13u3	https://snapshot.debian.org/package/gst-plugins-base1.0/1.26.2-1%2Bdeb13u3/	libgstreamer-plugins-base1.0-0
+gstreamer1.0	1.26.2-2	https://snapshot.debian.org/package/gstreamer1.0/1.26.2-2/	libgstreamer1.0-0
+gtk+2.0	2.24.33-7	https://snapshot.debian.org/package/gtk%2B2.0/2.24.33-7/	libgtk2.0-0t64 libgtk2.0-common
+gtk+3.0	3.24.49-3	https://snapshot.debian.org/package/gtk%2B3.0/3.24.49-3/	gir1.2-gtk-3.0 libgtk-3-0t64 libgtk-3-common
+gtk4	4.18.6+ds-2	https://snapshot.debian.org/package/gtk4/4.18.6%2Bds-2/	gtk-update-icon-cache libgtk-4-1 libgtk-4-common
+gtkhash	1.5-3	https://snapshot.debian.org/package/gtkhash/1.5-3/	gtkhash
+gtklp	1.3.4-3	https://snapshot.debian.org/package/gtklp/1.3.4-3/	gtklp
+gtkmm2.4	1:2.24.5-6	https://snapshot.debian.org/package/gtkmm2.4/1%3A2.24.5-6/	libgtkmm-2.4-1t64
+gtksourceview5	5.16.0-1	https://snapshot.debian.org/package/gtksourceview5/5.16.0-1/	libgtksourceview-5-0 libgtksourceview-5-common
+gucharmap	1:15.1.5-1	https://snapshot.debian.org/package/gucharmap/1%3A15.1.5-1/	gucharmap libgucharmap-2-90-7
+gwaterfall	0.1-6	https://snapshot.debian.org/package/gwaterfall/0.1-6/	gwaterfall
+gzip	1.13-1+deb13u1	https://snapshot.debian.org/package/gzip/1.13-1%2Bdeb13u1/	gzip
+harfbuzz	10.2.0-1+deb13u1	https://snapshot.debian.org/package/harfbuzz/10.2.0-1%2Bdeb13u1/	gir1.2-harfbuzz-0.0 libharfbuzz-gobject0 libharfbuzz-icu0 libharfbuzz-subset0 libharfbuzz0b
+hicolor-icon-theme	0.18-2	https://snapshot.debian.org/package/hicolor-icon-theme/0.18-2/	hicolor-icon-theme
+highway	1.2.0-2	https://snapshot.debian.org/package/highway/1.2.0-2/	libhwy1t64
+hunspell	1.7.2+really1.7.2-10	https://snapshot.debian.org/package/hunspell/1.7.2%2Breally1.7.2-10/	libhunspell-1.7-0
+hyphen	2.8.8-7	https://snapshot.debian.org/package/hyphen/2.8.8-7/	libhyphen0
+icu	76.1-4	https://snapshot.debian.org/package/icu/76.1-4/	libicu76
+init-system-helpers	1.69~deb13u1	https://snapshot.debian.org/package/init-system-helpers/1.69~deb13u1/	init-system-helpers
+iso-codes	4.18.0-1	https://snapshot.debian.org/package/iso-codes/4.18.0-1/	iso-codes
+jbigkit	2.1-6.1	https://snapshot.debian.org/package/jbigkit/2.1-6.1/	libjbig0
+jpeg-xl	0.11.2-0.1~deb13u3	https://snapshot.debian.org/package/jpeg-xl/0.11.2-0.1~deb13u3/	libjxl-gdk-pixbuf libjxl0.11
+json-glib	1.10.6+ds-2	https://snapshot.debian.org/package/json-glib/1.10.6%2Bds-2/	libjson-glib-1.0-0 libjson-glib-1.0-common
+keyutils	1.6.3-6	https://snapshot.debian.org/package/keyutils/1.6.3-6/	libkeyutils1
+krb5	1.21.3-5+deb13u1	https://snapshot.debian.org/package/krb5/1.21.3-5%2Bdeb13u1/	libgssapi-krb5-2 libk5crypto3 libkrb5-3 libkrb5support0
+krb5	1.21.3-5+deb13u2	https://snapshot.debian.org/package/krb5/1.21.3-5%2Bdeb13u2/	libgssapi-krb5-2 libk5crypto3 libkrb5-3 libkrb5support0
+l3afpad	0.8.18.1.11-4	https://snapshot.debian.org/package/l3afpad/0.8.18.1.11-4/	l3afpad
+lapack	3.12.1-6	https://snapshot.debian.org/package/lapack/3.12.1-6/	libblas3 liblapack3
+lcms2	2.16-2+deb13u2	https://snapshot.debian.org/package/lcms2/2.16-2%2Bdeb13u2/	liblcms2-2
+lerc	4.0.0+ds-5	https://snapshot.debian.org/package/lerc/4.0.0%2Bds-5/	liblerc4
+libabw	0.1.3-1	https://snapshot.debian.org/package/libabw/0.1.3-1/	libabw-0.1-1
+libadwaita-1	1.7.6-1~deb13u1	https://snapshot.debian.org/package/libadwaita-1/1.7.6-1~deb13u1/	libadwaita-1-0
+libarchive	3.7.4-4+deb13u1	https://snapshot.debian.org/package/libarchive/3.7.4-4%2Bdeb13u1/	libarchive13t64
+libassuan	3.0.2-2	https://snapshot.debian.org/package/libassuan/3.0.2-2/	libassuan9
+libb2	0.98.1-1.1	https://snapshot.debian.org/package/libb2/0.98.1-1.1/	libb2-1
+libbsd	0.12.2-2	https://snapshot.debian.org/package/libbsd/0.12.2-2/	libbsd0
+libcap-ng	0.8.5-4	https://snapshot.debian.org/package/libcap-ng/0.8.5-4/	libcap-ng0
+libcap2	1:2.75-10+deb13u1	https://snapshot.debian.org/package/libcap2/1%3A2.75-10%2Bdeb13u1/	libcap2 libcap2-bin
+libcdr	0.1.7-1	https://snapshot.debian.org/package/libcdr/0.1.7-1/	libcdr-0.1-1
+libcloudproviders	0.3.6-2	https://snapshot.debian.org/package/libcloudproviders/0.3.6-2/	libcloudproviders0
+libcmis	0.6.2-2.1	https://snapshot.debian.org/package/libcmis/0.6.2-2.1/	libcmis-0.6-6t64
+libdatrie	0.2.13-3	https://snapshot.debian.org/package/libdatrie/0.2.13-3/	libdatrie1
+libdeflate	1.23-2	https://snapshot.debian.org/package/libdeflate/1.23-2/	libdeflate0
+libdrm	2.4.124-2	https://snapshot.debian.org/package/libdrm/2.4.124-2/	libdrm-amdgpu1 libdrm-common libdrm2
+libe-book	0.1.3-2	https://snapshot.debian.org/package/libe-book/0.1.3-2/	libe-book-0.1-1
+libedit	3.1-20250104-1	https://snapshot.debian.org/package/libedit/3.1-20250104-1/	libedit2
+libeot	0.01-5+deb13u1	https://snapshot.debian.org/package/libeot/0.01-5%2Bdeb13u1/	libeot0
+libepoxy	1.5.10-2	https://snapshot.debian.org/package/libepoxy/1.5.10-2/	libepoxy0
+libepubgen	0.1.1-1	https://snapshot.debian.org/package/libepubgen/0.1.1-1/	libepubgen-0.1-1
+libetonyek	0.1.12-1	https://snapshot.debian.org/package/libetonyek/0.1.12-1/	libetonyek-0.1-1
+libevdev	1.13.4+dfsg-1	https://snapshot.debian.org/package/libevdev/1.13.4%2Bdfsg-1/	libevdev2
+libevent	2.1.13-stable-1~deb13u1	https://snapshot.debian.org/package/libevent/2.1.13-stable-1~deb13u1/	libevent-2.1-7t64
+libexif	0.6.25-1+deb13u1	https://snapshot.debian.org/package/libexif/0.6.25-1%2Bdeb13u1/	libexif12
+libexttextcat	3.4.7-1	https://snapshot.debian.org/package/libexttextcat/3.4.7-1/	libexttextcat-2.0-0 libexttextcat-data
+libffi	3.4.8-2	https://snapshot.debian.org/package/libffi/3.4.8-2/	libffi8
+libfm	1.4.0-2	https://snapshot.debian.org/package/libfm/1.4.0-2/	libfm-data libfm-extra4t64 libfm-gtk-data libfm-gtk3-4t64 libfm4t64
+libfontenc	1:1.1.8-1	https://snapshot.debian.org/package/libfontenc/1%3A1.1.8-1/	libfontenc1
+libfreehand	0.1.2-3	https://snapshot.debian.org/package/libfreehand/0.1.2-3/	libfreehand-0.1-1
+libgcrypt20	1.11.0-7+deb13u1	https://snapshot.debian.org/package/libgcrypt20/1.11.0-7%2Bdeb13u1/	libgcrypt20
+libgedit-amtk	5.9.1-1	https://snapshot.debian.org/package/libgedit-amtk/5.9.1-1/	gir1.2-amtk-5 libgedit-amtk-5-0 libgedit-amtk-5-common
+libgedit-gfls	0.3.0-1	https://snapshot.debian.org/package/libgedit-gfls/0.3.0-1/	libgedit-gfls-1-0 libgedit-gfls-common
+libgedit-gtksourceview	299.5.0-1	https://snapshot.debian.org/package/libgedit-gtksourceview/299.5.0-1/	gir1.2-gtksource-300 libgedit-gtksourceview-300-3 libgedit-gtksourceview-300-common
+libgedit-tepl	6.13.0-2	https://snapshot.debian.org/package/libgedit-tepl/6.13.0-2/	gir1.2-tepl-6 libgedit-tepl-6-3 libgedit-tepl-common
+libglvnd	1.7.0-1	https://snapshot.debian.org/package/libglvnd/1.7.0-1/	libegl1 libgl1 libgles2 libglvnd0 libglx0 libopengl0
+libgpg-error	1.51-4	https://snapshot.debian.org/package/libgpg-error/1.51-4/	libgpg-error0
+libgudev	238-6	https://snapshot.debian.org/package/libgudev/238-6/	libgudev-1.0-0
+libhandy-1	1.8.3-2	https://snapshot.debian.org/package/libhandy-1/1.8.3-2/	libhandy-1-0
+libice	2:1.1.1-1	https://snapshot.debian.org/package/libice/2%3A1.1.1-1/	libice6
+libidn2	2.3.8-2	https://snapshot.debian.org/package/libidn2/2.3.8-2/	libidn2-0
+libinih	59-1	https://snapshot.debian.org/package/libinih/59-1/	libinih1 libinireader0
+libinput	1.28.1-1+deb13u1	https://snapshot.debian.org/package/libinput/1.28.1-1%2Bdeb13u1/	libinput-bin libinput10
+libjpeg-turbo	1:2.1.5-4	https://snapshot.debian.org/package/libjpeg-turbo/1%3A2.1.5-4/	libjpeg62-turbo
+libksba	1.6.7-2	https://snapshot.debian.org/package/libksba/1.6.7-2/	libksba8
+liblangtag	0.6.7-1	https://snapshot.debian.org/package/liblangtag/0.6.7-1/	liblangtag-common liblangtag1
+libmd	1.1.0-2	https://snapshot.debian.org/package/libmd/1.1.0-2/	libmd0
+libmspub	0.1.4-3	https://snapshot.debian.org/package/libmspub/0.1.4-3/	libmspub-0.1-1
+libmwaw	0.3.22-1	https://snapshot.debian.org/package/libmwaw/0.3.22-1/	libmwaw-0.3-3
+libnotify	0.8.6-1	https://snapshot.debian.org/package/libnotify/0.8.6-1/	libnotify4
+libnumbertext	1.0.11-4	https://snapshot.debian.org/package/libnumbertext/1.0.11-4/	libnumbertext-1.0-0 libnumbertext-data
+libodfgen	0.1.8-2	https://snapshot.debian.org/package/libodfgen/0.1.8-2/	libodfgen-0.1-1
+libpagemaker	0.0.4-1	https://snapshot.debian.org/package/libpagemaker/0.0.4-1/	libpagemaker-0.0-0
+libpeas	1.36.0-3	https://snapshot.debian.org/package/libpeas/1.36.0-3/	gir1.2-peas-1.0 libpeas-1.0-0 libpeas-common
+libpng1.6	1.6.48-1+deb13u6	https://snapshot.debian.org/package/libpng1.6/1.6.48-1%2Bdeb13u6/	libpng16-16t64
+libproxy	0.5.9-1	https://snapshot.debian.org/package/libproxy/0.5.9-1/	libproxy1v5
+libpsl	0.21.2-1.1	https://snapshot.debian.org/package/libpsl/0.21.2-1.1/	libpsl5t64
+libqxp	0.0.2-1	https://snapshot.debian.org/package/libqxp/0.0.2-1/	libqxp-0.0-0
+libreoffice	4:26.8.3.1-0+deb13u1	https://snapshot.debian.org/package/libreoffice/4%3A26.8.3.1-0%2Bdeb13u1/	fonts-opensymbol libreoffice-base-core libreoffice-calc libreoffice-common libreoffice-core libreoffice-draw libreoffice-gtk3 libreoffice-impress libreoffice-l10n-zh-cn libreoffice-style-colibre libreoffice-uiconfig-calc libreoffice-uiconfig-common libreoffice-uiconfig-draw libreoffice-uiconfig-impress libreoffice-uiconfig-writer libreoffice-writer libuno-cppu3t64 libuno-cppuhelpergcc3-3t64 libuno-purpenvhelpergcc3-3t64 libuno-sal3t64 libuno-salhelpergcc3-3t64 uno-libs-private ure
+librevenge	0.0.5-3	https://snapshot.debian.org/package/librevenge/0.0.5-3/	librevenge-0.0-0
+librsvg	2.60.0+dfsg-1+deb13u1	https://snapshot.debian.org/package/librsvg/2.60.0%2Bdfsg-1%2Bdeb13u1/	librsvg2-2 librsvg2-common
+libseccomp	2.6.0-2	https://snapshot.debian.org/package/libseccomp/2.6.0-2/	libseccomp2
+libsecret	0.21.7-1	https://snapshot.debian.org/package/libsecret/0.21.7-1/	libsecret-1-0
+libselinux	3.8.1-1	https://snapshot.debian.org/package/libselinux/3.8.1-1/	libselinux1
+libsemanage	3.8.1-1	https://snapshot.debian.org/package/libsemanage/3.8.1-1/	libsemanage-common libsemanage2
+libsepol	3.8.1-1	https://snapshot.debian.org/package/libsepol/3.8.1-1/	libsepol2
+libsigc++-2.0	2.12.1-3	https://snapshot.debian.org/package/libsigc%2B%2B-2.0/2.12.1-3/	libsigc++-2.0-0v5
+libsm	2:1.2.6-1	https://snapshot.debian.org/package/libsm/2%3A1.2.6-1/	libsm6
+libsodium	1.0.18-1+deb13u1	https://snapshot.debian.org/package/libsodium/1.0.18-1%2Bdeb13u1/	libsodium23
+libsoup3	3.6.5-3	https://snapshot.debian.org/package/libsoup3/3.6.5-3/	libsoup-3.0-0 libsoup-3.0-common
+libspelling	0.4.8-1	https://snapshot.debian.org/package/libspelling/0.4.8-1/	libspelling-1-2 libspelling-common
+libssh2	1.11.1-1+deb13u2	https://snapshot.debian.org/package/libssh2/1.11.1-1%2Bdeb13u2/	libssh2-1t64
+libstaroffice	0.0.7-1	https://snapshot.debian.org/package/libstaroffice/0.0.7-1/	libstaroffice-0.0-0
+libtasn1-6	4.20.0-2+deb13u1	https://snapshot.debian.org/package/libtasn1-6/4.20.0-2%2Bdeb13u1/	libtasn1-6
+libtext-charwidth-perl	0.04-11	https://snapshot.debian.org/package/libtext-charwidth-perl/0.04-11/	libtext-charwidth-perl
+libtext-iconv-perl	1.7-8	https://snapshot.debian.org/package/libtext-iconv-perl/1.7-8/	libtext-iconv-perl
+libtext-wrapi18n-perl	0.06-10	https://snapshot.debian.org/package/libtext-wrapi18n-perl/0.06-10/	libtext-wrapi18n-perl
+libthai	0.1.29-2	https://snapshot.debian.org/package/libthai/0.1.29-2/	libthai-data libthai0
+libtool	2.5.4-4	https://snapshot.debian.org/package/libtool/2.5.4-4/	libltdl7
+libunistring	1.3-2	https://snapshot.debian.org/package/libunistring/1.3-2/	libunistring5
+libunwind	1.8.1-0.1	https://snapshot.debian.org/package/libunwind/1.8.1-0.1/	libunwind8
+libutempter	1.2.1-4	https://snapshot.debian.org/package/libutempter/1.2.1-4/	libutempter0
+libvisio	0.1.7-1+deb13u1	https://snapshot.debian.org/package/libvisio/0.1.7-1%2Bdeb13u1/	libvisio-0.1-1
+libvpx	1.15.0-2.1+deb13u1	https://snapshot.debian.org/package/libvpx/1.15.0-2.1%2Bdeb13u1/	libvpx9
+libwacom	2.14.0-1	https://snapshot.debian.org/package/libwacom/2.14.0-1/	libwacom-common libwacom9
+libwebp	1.5.0-0.1	https://snapshot.debian.org/package/libwebp/1.5.0-0.1/	libsharpyuv0 libwebp7 libwebpdemux2 libwebpmux3
+libwpd	0.10.3-2	https://snapshot.debian.org/package/libwpd/0.10.3-2/	libwpd-0.10-10
+libwpg	0.3.4-3	https://snapshot.debian.org/package/libwpg/0.3.4-3/	libwpg-0.3-3
+libwps	0.4.14-2	https://snapshot.debian.org/package/libwps/0.4.14-2/	libwps-0.4-4
+libx11	2:1.8.12-1	https://snapshot.debian.org/package/libx11/2%3A1.8.12-1/	libx11-6 libx11-data libx11-dev libx11-xcb1
+libxau	1:1.0.11-1	https://snapshot.debian.org/package/libxau/1%3A1.0.11-1/	libxau6
+libxaw	2:1.0.16-1	https://snapshot.debian.org/package/libxaw/2%3A1.0.16-1/	libxaw7
+libxcb	1.17.0-2	https://snapshot.debian.org/package/libxcb/1.17.0-2/	libxcb-damage0 libxcb-dri3-0 libxcb-glx0 libxcb-present0 libxcb-randr0 libxcb-render0 libxcb-shape0 libxcb-shm0 libxcb-sync1 libxcb-xfixes0 libxcb-xinput0 libxcb-xkb1 libxcb1 libxcb1-dev
+libxcomposite	1:0.4.6-1	https://snapshot.debian.org/package/libxcomposite/1%3A0.4.6-1/	libxcomposite1
+libxcrypt	1:4.4.38-1	https://snapshot.debian.org/package/libxcrypt/1%3A4.4.38-1/	libcrypt1
+libxcursor	1:1.2.3-1	https://snapshot.debian.org/package/libxcursor/1%3A1.2.3-1/	libxcursor1
+libxdamage	1:1.1.6-1	https://snapshot.debian.org/package/libxdamage/1%3A1.1.6-1/	libxdamage1
+libxdmcp	1:1.1.5-1	https://snapshot.debian.org/package/libxdmcp/1%3A1.1.5-1/	libxdmcp6
+libxext	2:1.3.4-1	https://snapshot.debian.org/package/libxext/2%3A1.3.4-1/	libxext-dev libxext6
+libxfce4ui	4.20.1-1	https://snapshot.debian.org/package/libxfce4ui/4.20.1-1/	libxfce4ui-2-0 libxfce4ui-common
+libxfce4util	4.20.1-1	https://snapshot.debian.org/package/libxfce4util/4.20.1-1/	libxfce4util-common libxfce4util7
+libxfixes	1:6.0.0-2	https://snapshot.debian.org/package/libxfixes/1%3A6.0.0-2/	libxfixes3
+libxfont	1:2.0.6-1+deb13u1	https://snapshot.debian.org/package/libxfont/1%3A2.0.6-1%2Bdeb13u1/	libxfont2
+libxi	2:1.8.2-1	https://snapshot.debian.org/package/libxi/2%3A1.8.2-1/	libxi-dev libxi6
+libxinerama	2:1.1.4-3	https://snapshot.debian.org/package/libxinerama/2%3A1.1.4-3/	libxinerama1
+libxkbcommon	1.7.0-2	https://snapshot.debian.org/package/libxkbcommon/1.7.0-2/	libxkbcommon-x11-0 libxkbcommon0 libxkbregistry0
+libxkbfile	1:1.1.0-1	https://snapshot.debian.org/package/libxkbfile/1%3A1.1.0-1/	libxkbfile1
+libxml2	2.12.7+dfsg+really2.9.14-2.1+deb13u3	https://snapshot.debian.org/package/libxml2/2.12.7%2Bdfsg%2Breally2.9.14-2.1%2Bdeb13u3/	libxml2
+libxmlb	0.3.22-1	https://snapshot.debian.org/package/libxmlb/0.3.22-1/	libxmlb2
+libxmu	2:1.1.3-3	https://snapshot.debian.org/package/libxmu/2%3A1.1.3-3/	libxmu6 libxmuu1
+libxpm	1:3.5.17-1+deb13u1	https://snapshot.debian.org/package/libxpm/1%3A3.5.17-1%2Bdeb13u1/	libxpm4
+libxrandr	2:1.5.4-1	https://snapshot.debian.org/package/libxrandr/2%3A1.5.4-1/	libxrandr2
+libxrender	1:0.9.12-1	https://snapshot.debian.org/package/libxrender/1%3A0.9.12-1/	libxrender1
+libxshmfence	1.3.3-1	https://snapshot.debian.org/package/libxshmfence/1.3.3-1/	libxshmfence1
+libxslt	1.1.35-1.2+deb13u3	https://snapshot.debian.org/package/libxslt/1.1.35-1.2%2Bdeb13u3/	libxslt1.1
+libxt	1:1.2.1-1.2	https://snapshot.debian.org/package/libxt/1%3A1.2.1-1.2/	libxt6t64
+libxtst	2:1.2.5-1	https://snapshot.debian.org/package/libxtst/2%3A1.2.5-1/	libxtst-dev libxtst6
+libxv	2:1.0.11-1.1	https://snapshot.debian.org/package/libxv/2%3A1.0.11-1.1/	libxv1
+libxxf86dga	2:1.1.5-1	https://snapshot.debian.org/package/libxxf86dga/2%3A1.1.5-1/	libxxf86dga1
+libxxf86vm	1:1.1.4-1	https://snapshot.debian.org/package/libxxf86vm/1%3A1.1.4-1/	libxxf86vm1
+libyaml	0.2.5-2	https://snapshot.debian.org/package/libyaml/0.2.5-2/	libyaml-0-2
+libzmf	0.0.2-1	https://snapshot.debian.org/package/libzmf/0.0.2-1/	libzmf-0.0-0
+libzstd	1.5.7+dfsg-1	https://snapshot.debian.org/package/libzstd/1.5.7%2Bdfsg-1/	libzstd1
+libzstd	1.5.7+dfsg-1+deb13u1	https://snapshot.debian.org/package/libzstd/1.5.7%2Bdfsg-1%2Bdeb13u1/	libzstd1
+linux	6.12.117-1	https://snapshot.debian.org/package/linux/6.12.117-1/	linux-libc-dev
+llvm-toolchain-19	1:19.1.7-3	https://snapshot.debian.org/package/llvm-toolchain-19/1%3A19.1.7-3/	libllvm19
+lm-sensors	1:3.6.2-2	https://snapshot.debian.org/package/lm-sensors/1%3A3.6.2-2/	libsensors-config libsensors5
+lsb	11.6	https://snapshot.debian.org/package/lsb/11.6/	lsb-base
+lua5.3	5.3.6-2	https://snapshot.debian.org/package/lua5.3/5.3.6-2/	liblua5.3-0
+lxmenu-data	0.1.6-3	https://snapshot.debian.org/package/lxmenu-data/0.1.6-3/	lxmenu-data
+lz4	1.10.0-4	https://snapshot.debian.org/package/lz4/1.10.0-4/	liblz4-1
+lzo2	2.10-3	https://snapshot.debian.org/package/lzo2/2.10-3/	liblzo2-2
+md4c	0.5.2-2	https://snapshot.debian.org/package/md4c/0.5.2-2/	libmd4c-html0 libmd4c0
+media-types	13.0.0	https://snapshot.debian.org/package/media-types/13.0.0/	media-types
+menu-cache	1.1.1-1	https://snapshot.debian.org/package/menu-cache/1.1.1-1/	libmenu-cache-bin libmenu-cache3
+mesa	25.0.7-2+deb13u1	https://snapshot.debian.org/package/mesa/25.0.7-2%2Bdeb13u1/	libegl-mesa0 libgbm1 libgl1-mesa-dri libglx-mesa0 mesa-libgallium
+mhash	0.9.9.9-10	https://snapshot.debian.org/package/mhash/0.9.9.9-10/	libmhash2
+mpclib3	1.3.1-1	https://snapshot.debian.org/package/mpclib3/1.3.1-1/	libmpc3
+mpfr4	4.2.2-1	https://snapshot.debian.org/package/mpfr4/4.2.2-1/	libmpfr6
+mtdev	1.1.7-1	https://snapshot.debian.org/package/mtdev/1.1.7-1/	libmtdev1t64
+mtpaint	3.50.11-1	https://snapshot.debian.org/package/mtpaint/3.50.11-1/	mtpaint
+mythes	2:1.2.5-1	https://snapshot.debian.org/package/mythes/2%3A1.2.5-1/	libmythes-1.2-0
+nautilus	48.3-2	https://snapshot.debian.org/package/nautilus/48.3-2/	libnautilus-extension4
+ncurses	6.5+20250216-2	https://snapshot.debian.org/package/ncurses/6.5%2B20250216-2/	libncursesw6 libtinfo6 ncurses-base
+netbase	6.5	https://snapshot.debian.org/package/netbase/6.5/	netbase
+nettle	3.10.1-1	https://snapshot.debian.org/package/nettle/3.10.1-1/	libhogweed6t64 libnettle8t64
+nghttp2	1.64.0-1.1+deb13u2	https://snapshot.debian.org/package/nghttp2/1.64.0-1.1%2Bdeb13u2/	libnghttp2-14
+nghttp3	1.8.0-1	https://snapshot.debian.org/package/nghttp3/1.8.0-1/	libnghttp3-9
+ngtcp2	1.11.0-1+deb13u1	https://snapshot.debian.org/package/ngtcp2/1.11.0-1%2Bdeb13u1/	libngtcp2-16 libngtcp2-crypto-gnutls8
+npth	1.8-3	https://snapshot.debian.org/package/npth/1.8-3/	libnpth0t64
+nspr	2:4.36-1	https://snapshot.debian.org/package/nspr/2%3A4.36-1/	libnspr4
+nss	2:3.110-1+deb13u5	https://snapshot.debian.org/package/nss/2%3A3.110-1%2Bdeb13u5/	libnss3
+openjpeg2	2.5.3-2.1~deb13u2	https://snapshot.debian.org/package/openjpeg2/2.5.3-2.1~deb13u2/	libopenjp2-7
+openldap	2.6.10+dfsg-1	https://snapshot.debian.org/package/openldap/2.6.10%2Bdfsg-1/	libldap2
+openssl	3.5.10-1~deb13u1	https://snapshot.debian.org/package/openssl/3.5.10-1~deb13u1/	libssl3t64 openssl-provider-legacy
+openssl	3.5.9-1~deb13u1	https://snapshot.debian.org/package/openssl/3.5.9-1~deb13u1/	libssl3t64
+orc	1:0.4.41-1	https://snapshot.debian.org/package/orc/1%3A0.4.41-1/	liborc-0.4-0t64
+p11-kit	0.25.5-3	https://snapshot.debian.org/package/p11-kit/0.25.5-3/	libp11-kit0
+pam	1.7.0-5	https://snapshot.debian.org/package/pam/1.7.0-5/	libpam-modules libpam-modules-bin libpam0g
+pango1.0	1.56.3-1	https://snapshot.debian.org/package/pango1.0/1.56.3-1/	gir1.2-pango-1.0 libpango-1.0-0 libpangocairo-1.0-0 libpangoft2-1.0-0 libpangoxft-1.0-0
+pangomm	2.46.4-1	https://snapshot.debian.org/package/pangomm/2.46.4-1/	libpangomm-1.4-1v5
+pcmanfm	1.4.0-1	https://snapshot.debian.org/package/pcmanfm/1.4.0-1/	pcmanfm
+pcre2	10.46-1~deb13u3	https://snapshot.debian.org/package/pcre2/10.46-1~deb13u3/	libpcre2-16-0 libpcre2-8-0
+perl	5.40.1-6+deb13u1	https://snapshot.debian.org/package/perl/5.40.1-6%2Bdeb13u1/	perl-base
+pinentry	1.3.1-2	https://snapshot.debian.org/package/pinentry/1.3.1-2/	pinentry-curses
+pixman	0.44.0-3	https://snapshot.debian.org/package/pixman/0.44.0-3/	libpixman-1-0
+poppler	25.03.0-5+deb13u4	https://snapshot.debian.org/package/poppler/25.03.0-5%2Bdeb13u4/	libpoppler147
+procps	2:4.0.4-9	https://snapshot.debian.org/package/procps/2%3A4.0.4-9/	libproc2-0 procps
+python3-defaults	3.13.5-1	https://snapshot.debian.org/package/python3-defaults/3.13.5-1/	libpython3-stdlib python3 python3-minimal
+python3.13	3.13.5-2+deb13u5	https://snapshot.debian.org/package/python3.13/3.13.5-2%2Bdeb13u5/	libpython3.13 libpython3.13-minimal libpython3.13-stdlib python3.13 python3.13-minimal
+qt6-base	6.8.2+dfsg-9+deb13u2	https://snapshot.debian.org/package/qt6-base/6.8.2%2Bdfsg-9%2Bdeb13u2/	libqt6core6t64 libqt6dbus6 libqt6gui6 libqt6printsupport6 libqt6widgets6
+qt6-svg	6.8.2-3	https://snapshot.debian.org/package/qt6-svg/6.8.2-3/	libqt6svg6
+raptor2	2.0.16-6	https://snapshot.debian.org/package/raptor2/2.0.16-6/	libraptor2-0
+rasqal	0.9.33-2.1	https://snapshot.debian.org/package/rasqal/0.9.33-2.1/	librasqal3t64
+readline	8.2-6	https://snapshot.debian.org/package/readline/8.2-6/	libreadline8t64 readline-common
+redland	1.0.17-4	https://snapshot.debian.org/package/redland/1.0.17-4/	librdf0t64
+ristretto	0.13.3-1	https://snapshot.debian.org/package/ristretto/0.13.3-1/	ristretto
+rtmpdump	2.4+20151223.gitfa8646d.1-2	https://snapshot.debian.org/package/rtmpdump/2.4%2B20151223.gitfa8646d.1-2/	librtmp1
+rust-sequoia-sqv	1.3.0-3	https://snapshot.debian.org/package/rust-sequoia-sqv/1.3.0-3/	sqv
+scite	5.5.6-1	https://snapshot.debian.org/package/scite/5.5.6-1/	scite
+scowl	2020.12.07-4	https://snapshot.debian.org/package/scowl/2020.12.07-4/	hunspell-en-us
+sed	4.9-2+deb13u1	https://snapshot.debian.org/package/sed/4.9-2%2Bdeb13u1/	sed
+sensible-utils	0.0.25	https://snapshot.debian.org/package/sensible-utils/0.0.25/	sensible-utils
+shadow	1:4.17.5-0+deb13u1	https://snapshot.debian.org/package/shadow/1%3A4.17.5-0%2Bdeb13u1/	login.defs passwd
+shared-mime-info	2.4-5	https://snapshot.debian.org/package/shared-mime-info/2.4-5/	shared-mime-info
+snowball	2.2.0-4	https://snapshot.debian.org/package/snowball/2.2.0-4/	libstemmer0d
+sqlite3	3.46.1-7+deb13u2	https://snapshot.debian.org/package/sqlite3/3.46.1-7%2Bdeb13u2/	libsqlite3-0
+startup-notification	0.12-8	https://snapshot.debian.org/package/startup-notification/0.12-8/	libstartup-notification0
+suitesparse	1:7.10.1+dfsg-1	https://snapshot.debian.org/package/suitesparse/1%3A7.10.1%2Bdfsg-1/	libcolamd3 libsuitesparseconfig7
+systemd	257.13-1~deb13u1	https://snapshot.debian.org/package/systemd/257.13-1~deb13u1/	libsystemd0 libudev1
+sysvinit	3.14-4	https://snapshot.debian.org/package/sysvinit/3.14-4/	sysvinit-utils
+tar	1.35+dfsg-3.1	https://snapshot.debian.org/package/tar/1.35%2Bdfsg-3.1/	tar
+thunar	4.20.2-1+deb13u1	https://snapshot.debian.org/package/thunar/4.20.2-1%2Bdeb13u1/	libthunarx-3-0 thunar thunar-data
+tiff	4.7.0-3+deb13u3	https://snapshot.debian.org/package/tiff/4.7.0-3%2Bdeb13u3/	libtiff6
+tslib	1.22-1.1	https://snapshot.debian.org/package/tslib/1.22-1.1/	libts0t64
+tzdata	2026f-0+deb13u1	https://snapshot.debian.org/package/tzdata/2026f-0%2Bdeb13u1/	tzdata
+ucf	3.0052	https://snapshot.debian.org/package/ucf/3.0052/	ucf
+unzip	6.0-29+deb13u1	https://snapshot.debian.org/package/unzip/6.0-29%2Bdeb13u1/	unzip
+util-linux	2.41.5-0+deb13u1	https://snapshot.debian.org/package/util-linux/2.41.5-0%2Bdeb13u1/	libblkid1 libmount1 libuuid1
+viewnior	1.8-5	https://snapshot.debian.org/package/viewnior/1.8-5/	viewnior
+vim	2:9.1.1230-2+deb13u2	https://snapshot.debian.org/package/vim/2%3A9.1.1230-2%2Bdeb13u2/	vim vim-common vim-runtime vim-tiny
+vulkan-loader	1.4.309.0-1	https://snapshot.debian.org/package/vulkan-loader/1.4.309.0-1/	libvulkan1
+wayland	1.23.1-3	https://snapshot.debian.org/package/wayland/1.23.1-3/	libwayland-client0 libwayland-cursor0 libwayland-egl1 libwayland-server0
+webp-pixbuf-loader	0.2.7-1	https://snapshot.debian.org/package/webp-pixbuf-loader/0.2.7-1/	webp-pixbuf-loader
+x11-apps	7.7+11	https://snapshot.debian.org/package/x11-apps/7.7%2B11/	x11-apps
+x11-utils	7.7+7	https://snapshot.debian.org/package/x11-utils/7.7%2B7/	x11-utils
+x11-xkb-utils	7.7+9	https://snapshot.debian.org/package/x11-xkb-utils/7.7%2B9/	x11-xkb-utils
+xarchiver	1:0.5.4.25-2	https://snapshot.debian.org/package/xarchiver/1%3A0.5.4.25-2/	xarchiver
+xauth	1:1.1.2-1.1	https://snapshot.debian.org/package/xauth/1%3A1.1.2-1.1/	xauth
+xbitmaps	1.1.1-2.2	https://snapshot.debian.org/package/xbitmaps/1.1.1-2.2/	xbitmaps
+xcb-imdkit	1.0.9-1	https://snapshot.debian.org/package/xcb-imdkit/1.0.9-1/	libxcb-imdkit-dev libxcb-imdkit1
+xcb-util	0.4.1-1	https://snapshot.debian.org/package/xcb-util/0.4.1-1/	libxcb-util1
+xcb-util-cursor	0.1.5-1	https://snapshot.debian.org/package/xcb-util-cursor/0.1.5-1/	libxcb-cursor0
+xcb-util-image	0.4.0-2	https://snapshot.debian.org/package/xcb-util-image/0.4.0-2/	libxcb-image0
+xcb-util-keysyms	0.4.1-1	https://snapshot.debian.org/package/xcb-util-keysyms/0.4.1-1/	libxcb-keysyms1
+xcb-util-renderutil	0.3.10-1	https://snapshot.debian.org/package/xcb-util-renderutil/0.3.10-1/	libxcb-render-util0
+xcb-util-wm	0.4.2-1	https://snapshot.debian.org/package/xcb-util-wm/0.4.2-1/	libxcb-icccm4
+xdotool	1:3.20160805.1-5.1	https://snapshot.debian.org/package/xdotool/1%3A3.20160805.1-5.1/	libxdo3 xdotool
+xfconf	4.20.0-1	https://snapshot.debian.org/package/xfconf/4.20.0-1/	libxfconf-0-3 xfconf
+xfonts-base	1:1.0.5+nmu1	https://snapshot.debian.org/package/xfonts-base/1%3A1.0.5%2Bnmu1/	xfonts-base
+xfonts-encodings	1:1.0.4-2.2	https://snapshot.debian.org/package/xfonts-encodings/1%3A1.0.4-2.2/	xfonts-encodings
+xfonts-utils	1:7.7+7	https://snapshot.debian.org/package/xfonts-utils/1%3A7.7%2B7/	xfonts-utils
+xft	2.3.6-1	https://snapshot.debian.org/package/xft/2.3.6-1/	libxft2
+xkeyboard-config	2.42-1	https://snapshot.debian.org/package/xkeyboard-config/2.42-1/	xkb-data
+xmlsec1	1.2.41-1	https://snapshot.debian.org/package/xmlsec1/1.2.41-1/	libxmlsec1t64 libxmlsec1t64-nss
+xorg	1:7.7+24+deb13u1	https://snapshot.debian.org/package/xorg/1%3A7.7%2B24%2Bdeb13u1/	x11-common
+xorg-server	2:21.1.16-1.3+deb13u4	https://snapshot.debian.org/package/xorg-server/2%3A21.1.16-1.3%2Bdeb13u4/	xserver-common xvfb
+xorgproto	2024.1-1	https://snapshot.debian.org/package/xorgproto/2024.1-1/	x11proto-dev
+xterm	398-1	https://snapshot.debian.org/package/xterm/398-1/	xterm
+xxhash	0.8.3-2	https://snapshot.debian.org/package/xxhash/0.8.3-2/	libxxhash0
+xz-utils	5.8.1-1+deb13u2	https://snapshot.debian.org/package/xz-utils/5.8.1-1%2Bdeb13u2/	liblzma5
+yajl	2.1.0-5	https://snapshot.debian.org/package/yajl/2.1.0-5/	libyajl2
+z3	4.13.3-1	https://snapshot.debian.org/package/z3/4.13.3-1/	libz3-4
+zip	3.0-15+deb13u1	https://snapshot.debian.org/package/zip/3.0-15%2Bdeb13u1/	zip
+zlib	1:1.3.dfsg+really1.3.1-1+deb13u1	https://snapshot.debian.org/package/zlib/1%3A1.3.dfsg%2Breally1.3.1-1%2Bdeb13u1/	zlib1g
+zxcvbn-c	2.5+dfsg-2	https://snapshot.debian.org/package/zxcvbn-c/2.5%2Bdfsg-2/	libzxcvbn0
+zxing-cpp	2.3.0-4	https://snapshot.debian.org/package/zxing-cpp/2.3.0-4/	libzxing3

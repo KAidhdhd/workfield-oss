@@ -1,0 +1,11 @@
+Linux 工作区第三方软件声明
+
+Workfield 1.0.0（8）由 Kai 本人提供，应用标识为 com.kai.focuspod.suite。第三方软件、图标和商标归各自权利人所有。名称及图标仅用于识别软件，不表示合作或背书。各组件按各自许可提供，原版权和免责条款继续适用。本应用的其他条款不限制相应许可授予的权利。
+
+工作区采用 Debian GNU/Linux 的程序、库、字体和数据。我们选取部分文件，调整了位置、配置与启动方式。随版源码目录 third_party/linux/ 中的 apps.tsv、debian.tsv 列出主包和版本来源。按 copyright_sha256 在 copyright.zip 中查找同名 .txt 版权原文。各文件以适用许可为准。
+
+图标作者、出处、改动及授权见 APK 中的 assets/market/icon-notices/credits.tsv 及同目录许可材料。XTerm 迷你图标 © 2012 Thomas E. Dickey，采用 CC BY 4.0，原图随附，显示时使用平台字体。https://creativecommons.org/licenses/by/4.0/
+
+工作区以独立进程使用 Termux PRoot 及其加载器，原版权归 STMicroelectronics 等权利人所有。两者采用 GNU GPL 第 2 版或以后版本。静态链接的 Samba talloc 2.4.3 采用 GNU LGPL 第 3 版或以后版本。组合按 GPL 第 3 版及该库的 LGPL 第 3 版要求提供。
+
+2026 年 12 月 16 日，我们在 ashmem_memfd.c 中补充了 string.h 引用。许可全文、原始源码、修改和 Android 构建脚本见 third_party/linux/proot/。接收者可修改、替换、重新链接该库，并可为调试这些修改进行逆向工程。
