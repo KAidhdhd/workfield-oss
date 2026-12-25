@@ -1,0 +1,33 @@
+--- a/dix/devices.c
++++ b/dix/devices.c
+@@ -660,7 +660,7 @@
+ CorePointerProc(DeviceIntPtr pDev, int what)
+ {
+ #define NBUTTONS 10
+-#define NAXES 2
++#define NAXES 4
+     BYTE map[NBUTTONS + 1];
+     int i = 0;
+     Atom btn_labels[NBUTTONS] = { 0 };
+@@ -683,6 +683,9 @@
+ 
+         axes_labels[0] = XIGetKnownProperty(AXIS_LABEL_PROP_REL_X);
+         axes_labels[1] = XIGetKnownProperty(AXIS_LABEL_PROP_REL_Y);
++
++        axes_labels[2] = XIGetKnownProperty(AXIS_LABEL_PROP_REL_WHEEL);
++        axes_labels[3] = XIGetKnownProperty(AXIS_LABEL_PROP_REL_HWHEEL);
+ 
+         if (!InitPointerDeviceStruct
+             ((DevicePtr) pDev, map, NBUTTONS, btn_labels,
+@@ -692,6 +695,11 @@
+                    pDev->name);
+             return BadAlloc;    /* IPDS only fails on allocs */
+         }
++        /* Smooth scrolling on the virtual core and its XTEST slave.
++         * Keep wheel emulation for XI 2.0 and core clients. */
++        if (!SetScrollValuator(pDev, 2, SCROLL_TYPE_VERTICAL, 120, SCROLL_FLAG_PREFERRED) ||
++            !SetScrollValuator(pDev, 3, SCROLL_TYPE_HORIZONTAL, 120, SCROLL_FLAG_PREFERRED))
++            return BadAlloc;
+         /* axisVal is per-screen, last.valuators is desktop-wide */
+         pDev->valuator->axisVal[0] = scr->width / 2;
+         pDev->last.valuators[0] = pDev->valuator->axisVal[0] + scr->x;

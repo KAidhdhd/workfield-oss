@@ -30,3 +30,8 @@ pcmanfm	pcmanfm	1.4.0-1	local	pcmanfm	1.4.0-1	https://snapshot.debian.org/packag
 xdisplay	x11-utils	7.7+7	local	x11-utils	7.7+7	https://snapshot.debian.org/package/x11-utils/7.7%2B7/	7a072cd6d1247c3c1f6d12bcc8816ea6e074dfda70a10fc1c9028fab60096fca	X11 / MIT
 tinyview	vim-tiny	2:9.1.1230-2+deb13u2	local	vim	2:9.1.1230-2+deb13u2	https://snapshot.debian.org/package/vim/2%3A9.1.1230-2%2Bdeb13u2/	3e3b2ff8462a24f2f14f4afb202ddafbf1358b12ba2f95f1e87edfed0bc33eae	Vim
 gwaterfall	gwaterfall	0.1-6	local	gwaterfall	0.1-6	https://snapshot.debian.org/package/gwaterfall/0.1-6/	8184011dd7bb4ec6296e28de2e010e2a2b5af65d990af0631743736617a51638	FSFULLRWD
+chromium	chromium	156.0.8078.159-1~deb13u1	seed	chromium	156.0.8078.159-1~deb13u1	https://snapshot.debian.org/package/chromium/156.0.8078.159-1~deb13u1/	9ad4d4295986d00e674642dbfa40e4f4594bc8c04d51ce1ff9b7d71df08e1911	BSD-3-clause
+kcalc	kcalc	4:25.04.0-1	seed	kcalc	4:25.04.0-1	https://snapshot.debian.org/package/kcalc/4%3A25.04.0-1/	53979042725ed80a1bad2db7cb78ff4931a83aa8bbd4fb573cf25d75b13d54ff	GPL-2.0-or-later
+kcharselect	kcharselect	4:25.04.0-1	seed	kcharselect	4:25.04.0-1	https://snapshot.debian.org/package/kcharselect/4%3A25.04.0-1/	cb2037d357a8b08c19bb3de833d153dcad891c4e2c1262130c30ee8a4c426bd7	GPL-2.0-or-later
+mousepad	mousepad	0.6.3-1	seed	mousepad	0.6.3-1	https://snapshot.debian.org/package/mousepad/0.6.3-1/	a00b9abfe94f201c713601950ef66cafff3fa3110de0d7944373c313185803e0	GPL-2.0-or-later
+zim	zim	0.76.3-1	seed	zim	0.76.3-1	https://snapshot.debian.org/package/zim/0.76.3-1/	6d38c3a6e0b3f5316012dfc89b9510db461af8411c2d614ac3644e4992c4316f	GPL-2.0-or-later

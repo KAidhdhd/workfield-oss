@@ -32,3 +32,42 @@ sha256sum native/libproot.so native/libloader.so
 在具备同版应用构建输入的独立工程中，将这两个产物按原名放入模块所引用的 jniLibs/arm64-v8a/，在 APK 中对应 lib/arm64-v8a/libproot.so 和 lib/arm64-v8a/libloader.so。按工程输入更新校验记录。用 JDK 17 执行 `./gradlew assembleRelease`，用 Android 构建工具核对 16 KiB 对齐并以自己的测试密钥签名，运行 `apksigner verify 已签名.apk` 和 `adb install 已签名.apk`，在独立测试设备进入 Linux 工作区。不同签名请使用独立测试环境，勿覆盖已有安装或清除用户数据。
 
 第三方材料支持单独构建及重链上述组件，不含应用宿主工程、签名材料或场景资源。需要修改或安装材料时可按[源码承诺](SOURCE-OFFER.zh-CN.txt)索取。
+
+## Xvfb 的两根滚动轴
+
+2026 年 12 月 23 日，我们在 Debian xorg-server 2:21.1.16-1.3+deb13u4 的 dix/devices.c 为 Xvfb 虚拟指针增加纵向、横向滚动轴。随包文件为 lib/arm64-v8a/liblx6web0000.so。补丁沿用上游对应文件的许可，版权原文按 xvfb 对应记录见 copyright.zip。源包的 .dsc 见 dsc-files.tsv，原始归档和 Debian 差分见 source-files.tsv。
+
+1. 按源名 xorg-server 和上述完整版本在 [dsc-files.tsv](dsc-files.tsv) 找到 .dsc，在 [source-files.tsv](source-files.tsv) 取同版 .orig.tar.gz 和 .diff.gz。按表核对三份的长度与 SHA-256。
+2. 在 Debian 13 arm64 的独立目录中复制 [xorg-server](xorg-server/) 的 README.md、deps.sh、build.sh 和 xvfb.patch，三份源包文件与脚本同级。把三个源文件直接放进含 build.sh 和 xvfb.patch 的 xorg-server/ 目录。进入该目录，以管理员权限运行 `sh deps.sh` 安装依赖，回到普通用户后运行 `sh build.sh`。脚本验证 .dsc 中的摘要、解包、应用补丁并编译 Xvfb。
+3. 产物名为 liblx6web0000.so。原版文件摘要见 [Xvfb 记录](xorg-server/README.md)。自行修改并重编时，以新产物替换自有构建中的对应 arm64-v8a 文件，再重新打包、对齐和签名。
+
+## 中文拼音库
+
+中文拼音输入使用独立的 libwfpinyin.so。接口代码和组合库按 LGPL-2.1-or-later 提供。可按许可修改、替换，并为调试这些修改进行逆向工程。接口源码、导出表、上游版本、词库、语言模型和许可见 pinyin/。
+
+按 [SOURCES.md](pinyin/SOURCES.md) 核对上游版本，在 Linux x86-64 按 [README.md](pinyin/README.md) 准备 libime、fcitx5、Zstandard 和 Boost、fmt 头文件。使用 Android NDK r27c 在 pinyin/ 中运行 `NDK=/path/to/android-ndk-r27c bash build.sh SRC OUT`。可修改 wfp.cpp，保留 export.map 列出的接口，重新链接后用 OUT/libwfpinyin.so 替换 APK 中 lib/arm64-v8a/libwfpinyin.so，重新对齐并使用自己的证书签名。不同签名不能直接覆盖原安装。
+
+## 对照本版构建
+
+本次屏内客体的文件树在安装包 assets/lx1221/apt.zip 中。解压后按 lx6-links 记录还原链接。通过 var/lib/dpkg/status 定位包和版本，按 debian.tsv 查找对应源码，保留权限与相对路径。浏览器层在 assets/lx6/web.zip，程序映射至 lib/arm64-v8a/，其中 Chromium 主程序 liblx6web0450.so 的 SHA-256 为 `144f78e3cd29d0a060f20d488d83a6e338a63a6bbed7536001fc86fe72df2f93`。前文的 root.bin 与 root.tsv 说明对应 G4 层。
+
+### 拼音构建输入
+
+在本目录用 sources.py 取得以下三个版本。将各自的 .orig.tar.xz 解压并去掉最外层目录，依次置于一个空目录 SRC 下的 libime、fcitx5、zstd。原始包名、程序集和许可见 [pinyin/SOURCES.md](pinyin/SOURCES.md)。
+
+```sh
+python3 -B sources.py --fetch libime '1.1.10+dict20250327-1'
+python3 -B sources.py --fetch fcitx5 '5.1.12-2'
+python3 -B sources.py --fetch libzstd '1.5.7+dfsg-1'
+```
+
+[Boost 头文件](https://deb.debian.org/debian/pool/main/b/boost1.83/libboost1.83-dev_1.83.0-4.2_amd64.deb) 与 [fmt 头文件](https://deb.debian.org/debian/pool/main/f/fmtlib/libfmt-dev_10.1.1+ds1-4_amd64.deb) 的 SHA-256 见 SOURCES.md。用 dpkg-deb -x 分别解包，将 usr/include/boost 和 usr/include/fmt 放入 SRC/include/。从 pinyin/ 用 bash 运行脚本，传入实际 NDK 目录和无空格的绝对输入输出路径。OUT 应使用空目录。
+
+上游 libime 归档已含以下两个可修改的数据源。相应转换工具和参数见该源包 data/CMakeLists.txt。修改后以同名文件替换 assets/ime/ 下的成品。
+
+| 源数据 | 源 SHA-256 | 成品 | 成品 SHA-256 |
+|---|---|---|---|
+| data/dict-20250327.tar.zst | 7ca6be4754c0d4c27ba7702c0dce651659bd2ca1faa5cbf2848d81a0053c8c13 | sc.dict | 2a3d0ae1f66567b9b61c7f348da090394374a7140ed7a601b12a6fca5ee575cc |
+| data/lm_sc.arpa-20250113.tar.zst | ee83ecf20d52e8bccdba4cf6cd57183d53c257713a5eb77ee3a63d50fc3796dd | zh_CN.lm | 6befd99fc39dc4eb8ba4410d24109fe73b94ee4655fa252ba739cbc308e349a7 |
+
+本版 libwfpinyin.so 的 SHA-256 为 `9faeb7fa037b25f9c63f2e854b5fc4fc84ab38368398d5bcb6e7a1f9eeb221a2`。wfp.cpp 与构建输入仅相差首行许可标记，export.map 一致。首次构建把 libime 的 src、fcitx5 的 src/lib、zstd 的 lib 分别放在 src、fcitx、zstd，按相对文件名将斜线和点换成下划线再加 .o，最后按对象名顺序链接。公开脚本从完整源码树生成配置头、编译并重链，目录布局、头文件准备和对象名与首次构建有差异。公开脚本试编件 SHA-256 为 `9052a97eaa7e6c3a61c82fb95313b5b879fff817999c88e7485b7d68aefa0c02`。已提供源码和重链方法，尚未复现与本版完全相同的二进制。

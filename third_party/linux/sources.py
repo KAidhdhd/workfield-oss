@@ -33,9 +33,9 @@ def lock():
  data=rows('source-files.tsv')
  src={key(r)for r in rows('source-versions.tsv')}
  binary=rows('debian.tsv')
- require(len(binary)==583 and {(r['source'],r['source_version'])for r in binary}==src,'binary versions')
- require(len(src)==367 and {key(r)for r in data}==src,'source versions')
- require(len(data)==len(set(map(path,data)))==1176 and sum(int(r['bytes']) for r in data)==2332389661,'file count')
+ require(len(binary)==719 and {(r['source'],r['source_version'])for r in binary} | {('libime','1.1.10+dict20250327-1'),('fcitx5','5.1.12-2')}==src,'binary versions')
+ require(len(src)==428 and {key(r)for r in data}==src,'source versions')
+ require(len(data)==len(set(map(path,data)))==1378 and sum(int(r['bytes']) for r in data)==3272766992,'file count')
  for r in data:
   require(re.fullmatch(r'(trixie|security)/pool/(updates/)?main/[A-Za-z0-9+~_.\-/]+',path(r)) and '..' not in P(path(r)).parts and re.fullmatch('[0-9a-f]{64}',r['sha256']),str(r))
  records={r['file']:r for r in rows('verified-downloads.tsv')}

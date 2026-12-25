@@ -1,12 +1,12 @@
 # 获取 Linux 组件源码
 
-[NOTICE](NOTICE.zh-CN.txt) · [源码承诺](SOURCE-OFFER.zh-CN.txt) · [构建与重链](BUILD.md)
+[声明](NOTICE.zh-CN.txt) · [源码承诺](SOURCE-OFFER.zh-CN.txt) · [构建与重链](BUILD.md) · [版本](../../README.md)
 
-[apps.tsv](apps.tsv) 列出 31 条主包映射。seed 表示预置，local 表示本地启用，source 表示目录资源。请以实际安装包界面为准。[debian.tsv](debian.tsv) 覆盖构建和运行各层，含历史和开发依赖，583 条记录合为 [367 个源版本](source-versions.tsv)。其中 13 条仅见于旧锁或开发头文件清单。按 copyright_sha256 在 [copyright.zip](copyright.zip) 查找相应版权原文。图标见 [credits.tsv](credits.tsv)，图标路径相对于 APK 的 assets/market/。
+[应用表](apps.tsv)保留 36 条主包映射，包含历史和开发层，不用作当前目录或可用性清单。[软件包表](debian.tsv)的 719 条记录包括当前客体、其他层、历史与构建依赖。scope 中的 RC3H-apt 对应随附客体 apt.zip 的 404 个实装包，逐包按 copyright_sha256 在 [copyright.zip](copyright.zip) 内取同名 .txt。404 件及 RC3H-web-additions 标出的 16 条浏览器补充声明均有原文。旧 xim-lock 的 7 份开发包版权文件已从同版本、同摘要的 Debian 二进制包补入。719 条均可按摘要查原文。
 
 ## 下载与核验
 
-在 Linux 的全新工作副本中，从本目录执行。需 Python 3.9 或更新版本、curl 和 GNU coreutils。先核仓库文件，再获取源归档。完整下载为 2,332,389,661 字节，请预留下载和构建空间。
+在 Linux 的干净工作副本中运行以下命令。需要 Python 3.9 或更高版本、curl 和 GNU coreutils。源归档总计 3,256,881,058 字节，另需解包及构建空间。
 
 ```sh
 sha256sum -c SHA256SUMS
@@ -14,8 +14,15 @@ python3 -B sources.py --fetch
 sha256sum -c archives.sha256
 ```
 
-已下载时省略 `--fetch`，脚本重新核对内容。只取一组时，例如 `python3 -B sources.py --fetch 7zip '25.01+dfsg-1~deb13u2'`。也可手工下载并按 archive/path 放置，同一 .dsc 的文件保持在同一目录。已存在而未通过校验的文件需先移到别处。脚本不会替换成其他版本。
+已下载时省略 `--fetch`。只取单个版本时，可用 `python3 -B sources.py --fetch xorg-server '2:21.1.16-1.3+deb13u4'`。也可以按 archive/path 将同一版本的文件放入同一目录。请先移走损坏文件再重取，勿换用新版本。
 
-[source-files.tsv](source-files.tsv) 含每一件的 SHA-256、长度、源码包名和版本、快照地址、镜像及版本页。快照地址按 20261217T235959Z 编列。[verified-downloads.tsv](verified-downloads.tsv) 记录 2026-12-19 实际取到并核对内容的来源，下载器优先用该地址。快照是备用地址，未逐条实取。主仓 356 版 1,134 件、安全仓 11 版 42 件，逐文件核对 SHA-256、字节数和 .dsc 声明的 Source、Version、Checksums-Sha256 清单。请取齐 367 个 .dsc 所列的 809 个配套文件，包括多个上游归档、签名或补丁。每版本合计 2 至 7 件。
+[源版本表](source-versions.tsv)覆盖 426 个 Debian 源版本，另含拼音库使用的 libime 与 fcitx5，共 428 版。[文件表](source-files.tsv)列出 428 个 .dsc 和 950 个对应文件，共 1,378 件。[.dsc 索引](dsc-files.tsv)与 [SHA-256 表](dsc.sha256)可单独使用。主仓 1,329 件，安全仓 49 件。已按 .dsc 内 Source、Version、Checksums-Sha256 和配套文件字节数逐组核对。
 
-若上述位置不可用，请按[书面承诺](SOURCE-OFFER.zh-CN.txt)联系取得同版文件，使用同一 SHA-256 清单复核。请勿在 Issues 留个人信息。
+[下载地址表](verified-downloads.tsv)列出与本地核验原件对应的下载位置。复用的上游缓存和备用快照地址未在本次逐个联网复测。若上游失效，按[书面承诺](SOURCE-OFFER.zh-CN.txt)申请补供同版文件。
+
+## 组件与入口
+
+- [拼音组件来源](pinyin/SOURCES.md)及[替换方法](pinyin/README.md)。词典和语言模型的源数据在 libime 源归档内。
+- [Xvfb](xorg-server/README.md) 的 .dsc 见 dsc-files.tsv，另两件见 source-files.tsv。三个文件与 build.sh 同目录。
+- Debian Chromium、chromium-common、chromium-l10n 采用 156.0.8078.159-1~deb13u1。版权见 copyright.zip。
+- [图标表](credits.tsv)对应安装包的 assets/market/icon-notices/credits.tsv。应用目录及网站图标另见安装包 assets/notices/catalog-B/credits.tsv 和 assets/notices/icons-B-extra/NOTICE.txt。

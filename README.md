@@ -1,11 +1,18 @@
-# Workfield 1.0.0（8）Linux 第三方源码
+# Workfield 1.0.0（8）屏内 Linux 开源材料
 
-[第三方声明](third_party/linux/NOTICE.zh-CN.txt) · [Kai 的书面源码承诺](third_party/linux/SOURCE-OFFER.zh-CN.txt) · [问题与补供请求](https://github.com/KAidhdhd/workfield-oss/issues)
+应用标识 `com.kai.focuspod.suite`。请先核对安装包 SHA-256。同一版本码可能对应不同构建。
 
-从 [应用表](third_party/linux/apps.tsv) 或 [Debian 软件包表](third_party/linux/debian.tsv) 取得 `source` 和 `source_version`。按完整版本号（包括冒号前的数字）在 [源码文件表](third_party/linux/source-files.tsv) 中选取同一版本的所有文件。可直接用 [已下载核验的链接](third_party/linux/verified-downloads.tsv) 或逐文件使用表内的 Debian 快照和镜像。无需购买证明。
+| 安装包 SHA-256 | 对应材料 |
+| --- | --- |
+| `687b305d9f4cc452bcd67b0387978f262480bc502439e203bc5746815ffa8fbd` | 本目录，2026-12-25，RC3H 应用构建提交 `75f1d8e193419b364bcb6fc22a932188e5967a8e` |
+| 2026-12-19 早期构建 | [保留的旧版材料](https://github.com/KAidhdhd/workfield-oss/tree/bc03175f7f1539f3838593f8aed82598405e2291) |
 
-- [按版本查 .dsc](third_party/linux/dsc-files.tsv) · [全部归档 SHA-256](third_party/linux/archives.sha256) · [仅 .dsc 的 SHA-256](third_party/linux/dsc.sha256)
-- [PRoot、loader、talloc 原始源码及许可](third_party/linux/proot/) · [修改、构建、安装与重链](third_party/linux/BUILD.md)
-- [下载和校验步骤](third_party/linux/README.md) · [本目录文件校验表](SHA256SUMS)
+[第三方声明](third_party/linux/NOTICE.zh-CN.txt) · [书面源码承诺](third_party/linux/SOURCE-OFFER.zh-CN.txt) · [索取与报错](https://github.com/KAidhdhd/workfield-oss/issues)
 
-链接失效、文件摘要不符或需要同版补充材料时，请在 Issues 注明版本、包名和缺少的文件。请勿公开个人联系方式、应用数据或收件地址。
+## 取得同版源码
+
+1. 在仓库根目录运行 `sha256sum -c SHA256SUMS`。进入 [third_party/linux](third_party/linux/)，按[核验说明](third_party/linux/README.md)取源。在该目录执行 `python3 -B sources.py --fetch` 可取齐全部 Debian 源归档。也可从[文件表](third_party/linux/source-files.tsv)按版本逐项下载，用 [SHA-256](third_party/linux/archives.sha256) 校验。无需访问其他私有仓库。
+2. 从 [Debian 包表](third_party/linux/debian.tsv) 的 source 和 source_version 确认源码包名及完整版本。RC3H-apt 标出本次客体中已装的 404 个包。表中另有其他运行层、历史记录和构建依赖。下载目录里仅提供入口的软件不代表已随包分发。
+3. [构建、修改和替换](third_party/linux/BUILD.md)涵盖 [PRoot、loader 与 talloc](third_party/linux/proot/)、[拼音接口和上游](third_party/linux/pinyin/)及 [Xvfb 补丁](third_party/linux/xorg-server/)。构建方法和已验证的范围见相应章节。
+
+链接失效、摘要不符或需同版材料，请在 Issues 提供应用版本、安装包摘要及所需组件。请勿公开个人信息、设备数据或收件地址。
