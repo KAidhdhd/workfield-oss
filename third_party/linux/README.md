@@ -2,7 +2,7 @@
 
 [声明](NOTICE.zh-CN.txt) · [源码承诺](SOURCE-OFFER.zh-CN.txt) · [构建与重链](BUILD.md) · [版本](../../README.md)
 
-[应用表](apps.tsv)保留 36 条主包映射，包含历史和开发层，不用作当前目录或可用性清单。[软件包表](debian.tsv)的 719 条记录包括当前客体、其他层、历史与构建依赖。scope 中的 RC3H-apt 对应随附客体 apt.zip 的 404 个实装包，逐包按 copyright_sha256 在 [copyright.zip](copyright.zip) 内取同名 .txt。404 件及 RC3H-web-additions 标出的 16 条浏览器补充声明均有原文。旧 xim-lock 的 7 份开发包版权文件已从同版本、同摘要的 Debian 二进制包补入。719 条均可按摘要查原文。
+[应用表](apps.tsv)保留 36 条主包映射，包含历史和开发层，不用作当前目录或可用性清单。[软件包表](debian.tsv)的 719 条记录包括当前客体、其他层、历史与构建依赖。scope 中的 RC3M-apt 对应随附客体 apt.zip 的 404 个实装包，逐包按 copyright_sha256 在 [copyright.zip](copyright.zip) 内取同名 .txt。404 件及 RC3M-web-additions 标出的 16 条浏览器补充声明均有原文。旧 xim-lock 的 7 份开发包版权文件已从同版本、同摘要的 Debian 二进制包补入。719 条均可按摘要查原文。
 
 ## 下载与核验
 

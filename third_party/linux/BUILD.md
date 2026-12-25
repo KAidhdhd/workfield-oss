@@ -71,3 +71,55 @@ python3 -B sources.py --fetch libzstd '1.5.7+dfsg-1'
 | data/lm_sc.arpa-20250113.tar.zst | ee83ecf20d52e8bccdba4cf6cd57183d53c257713a5eb77ee3a63d50fc3796dd | zh_CN.lm | 6befd99fc39dc4eb8ba4410d24109fe73b94ee4655fa252ba739cbc308e349a7 |
 
 本版 libwfpinyin.so 的 SHA-256 为 `9faeb7fa037b25f9c63f2e854b5fc4fc84ab38368398d5bcb6e7a1f9eeb221a2`。wfp.cpp 与构建输入仅相差首行许可标记，export.map 一致。首次构建把 libime 的 src、fcitx5 的 src/lib、zstd 的 lib 分别放在 src、fcitx、zstd，按相对文件名将斜线和点换成下划线再加 .o，最后按对象名顺序链接。公开脚本从完整源码树生成配置头、编译并重链，目录布局、头文件准备和对象名与首次构建有差异。公开脚本试编件 SHA-256 为 `9052a97eaa7e6c3a61c82fb95313b5b879fff817999c88e7485b7d68aefa0c02`。已提供源码和重链方法，尚未复现与本版完全相同的二进制。
+
+## tawcroot
+
+RC3M 的 `lib/arm64-v8a/libtawcroot.so` 共 184640 字节，SHA-256 为 `37f1857331b9ee4e8d5f946add0d8aae96c6fc59b9ad73288aeacddb5993a558`。相对 RC3H 的 `f006f7595780a0930b643ebd8011daea2c8000d43edb4137fdb73898c8047fda`，仅改 `tawcroot/src/main.c`，增加 `--window-of` 让应用和同窗显示服务使用相同的共享内存标识。版权与 MIT 许可见 [NOTICE](NOTICE.zh-CN.txt)。
+以下为相对 RC3H 的增量，非完整源码。为保留空行，以竖线表示上下文行的首个空格。在本目录执行 `sed -n '/^~~~text$/,/^~~~$/p' BUILD.md | sed '1d;$d;s/^|/ /' > window-of.patch`，核对 SHA-256 为 `fc7a237c6391708ba05d70b1eac1ed722f50a15ee55f054c73b06aeda8ac58fb`。在 RC3H 源目录使用 `patch -p1`，输入该补丁。修改前后 main.c 的 SHA-256 分别为 `5255115c369215a3d25fbbae71f2d47ce86ef08b9cd84036f902a745b51c6669`、`eafbef337f42e72fd52606f17edc51253d71ac10d38c9d76f79860b67013ec09`。
+
+~~~text
+--- a/tawcroot/src/main.c
++++ b/tawcroot/src/main.c
+@@ -177,11 +177,26 @@
+|	size_t      n_binds   = 0;
+|	int         cmd_start = -1;
+|	int         new_session = 0, app_user = 0, window = 0;
++	long        window_owner = 0;
+|
+|	int i = 1;
+|	while (i < argc) {
+|		if (tawc_streq(argv[i], "--")) { cmd_start = i + 1; break; }
+|		if (tawc_streq(argv[i], "--window")) { window = 1; ++i; continue; }
++		if (tawc_streq(argv[i], "--window-of")) {
++			/* Join the IPC namespace of a running --window launch: an app
++			 * and its private X server must agree on SysV ids for MIT-SHM. */
++			if (i + 1 >= argc) usage(2);
++			const char *d = argv[i + 1];
++			long owner = 0;
++			while (*d >= '0' && *d <= '9' && owner <= 0x7fffffff)
++				owner = owner * 10 + (*d++ - '0');
++			if (*d || owner < 2 || owner > 0x7fffffff) usage(2);
++			window_owner = owner;
++			window = 1;
++			i += 2;
++			continue;
++		}
+|		if (tawc_streq(argv[i], "--app-user")) { app_user = 1; ++i; continue; }
+|		if (tawc_streq(argv[i], "-s")) {
+|			new_session = 1;
+@@ -215,8 +230,13 @@
+|
+|	tawcroot_rootfs_init(rootfs, bind_specs, n_binds);
+|	if (window) {
+-		long pid = tawc_getpid();
++		long pid = window_owner ? window_owner : tawc_getpid();
+|		long born = tawcroot_window_birth(pid);
++		/* Never invent a namespace for an owner that is gone or hidden. */
++		if (window_owner && born <= 0) {
++			tawc_io_str("tawcroot: window owner is not running\n");
++			tawc_exit_group(95);
++		}
+|		tawcroot_ipc_set_key(IPC_WINDOW_TAG | (uint32_t)pid,
+|				     born > 0 ? (uint64_t)born : 0);
+|	}
+~~~
