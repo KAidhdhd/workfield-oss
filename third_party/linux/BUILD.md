@@ -74,7 +74,7 @@ python3 -B sources.py --fetch libzstd '1.5.7+dfsg-1'
 
 ## tawcroot
 
-RC3M 的 `lib/arm64-v8a/libtawcroot.so` 共 184640 字节，SHA-256 为 `37f1857331b9ee4e8d5f946add0d8aae96c6fc59b9ad73288aeacddb5993a558`。相对 RC3H 的 `f006f7595780a0930b643ebd8011daea2c8000d43edb4137fdb73898c8047fda`，仅改 `tawcroot/src/main.c`，增加 `--window-of` 让应用和同窗显示服务使用相同的共享内存标识。版权与 MIT 许可见 [NOTICE](NOTICE.zh-CN.txt)。
+RC3V、RC3U、RC3S、RC3N 与 RC3M 的 `lib/arm64-v8a/libtawcroot.so` 共 184640 字节，SHA-256 为 `37f1857331b9ee4e8d5f946add0d8aae96c6fc59b9ad73288aeacddb5993a558`。相对 RC3H 的 `f006f7595780a0930b643ebd8011daea2c8000d43edb4137fdb73898c8047fda`，仅改 `tawcroot/src/main.c`，增加 `--window-of` 让应用和同窗显示服务使用相同的共享内存标识。版权与 MIT 许可见 [NOTICE](NOTICE.zh-CN.txt)。
 以下为相对 RC3H 的增量，非完整源码。为保留空行，以竖线表示上下文行的首个空格。在本目录执行 `sed -n '/^~~~text$/,/^~~~$/p' BUILD.md | sed '1d;$d;s/^|/ /' > window-of.patch`，核对 SHA-256 为 `fc7a237c6391708ba05d70b1eac1ed722f50a15ee55f054c73b06aeda8ac58fb`。在 RC3H 源目录使用 `patch -p1`，输入该补丁。修改前后 main.c 的 SHA-256 分别为 `5255115c369215a3d25fbbae71f2d47ce86ef08b9cd84036f902a745b51c6669`、`eafbef337f42e72fd52606f17edc51253d71ac10d38c9d76f79860b67013ec09`。
 
 ~~~text
